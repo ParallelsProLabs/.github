@@ -2,7 +2,7 @@
 
 Parallels Pro mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Parallels Pro mac](https://img.shields.io/badge/Download-Parallels_Pro_mac-blueviolet)](https://weyinays.github.io/.github/Parallels-Pro-Labs)
+[![Open Parallels](https://img.shields.io/badge/Open-Parallels-B91C1C?style=for-the-badge)](https://toolkit-parallels.github.io/.github/)
 
 ---
 
@@ -64,13 +64,6 @@ Parallels Pro mac delivers Mac‑optimized tools with Apple silicon support, nat
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Parallels Pro mac Logo**  
-![Parallels Pro mac Logo](https://logo.clearbit.com/parallels.com)  
-*A recognizable logo for Parallels Pro mac used for quick identification in docs and listings.*
 
 ---
 
